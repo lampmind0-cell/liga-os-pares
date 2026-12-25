@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-MZ"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liga os Pares | LampMind Engenharia</title>
+<link rel="stylesheet" href="estilo.css"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="192.png"><meta name="theme-color" content="#102952">
+<header><strong><img src="logo.svg" width="48" alt=""> LampMind</strong><button id="reset">↻ Reiniciar</button></header>
+<main><section>
+<small>ENGENHARIA ELÉCTRICA</small>
+<h1>Liga os <em>Pares</em></h1>
+<p>Associa cada símbolo ao nome do componente. Podes começar por qualquer carta.</p>
+<nav aria-label="Nível"><button value="4">Fácil</button><button value="6">Médio</button><button value="10">Difícil</button></nav>
+<div id="stats"><div>Pares<b id="pairs"></b></div><div>Movimentos<b id="moves"></b></div><div>Tempo<b id="time"></b></div><div>Pontos<b id="points"></b></div></div>
+<div id="best"></div>
+<button id="study">Consultar símbolos ↗</button></section><article><div id="board"></div><div id="info" role="status"></div></article></main>
+<footer><details><summary>Como jogar</summary>Toca nas cartas ou usa as setas e Enter. Cada tentativa com duas cartas conta como um movimento. Ganhas 100 pontos por par e perdes 10 por erro, até ao mínimo de zero. O recorde é a maior pontuação neste dispositivo, por nível. Mudar de nível inicia outra partida.</details><span id="offline"></span></footer>
+<dialog><small>NÍVEL COMPLETO</small><h2>Encontraste todos os pares!</h2><p id="result"></p><button id="again">Jogar de novo</button></dialog>
+<dialog id="guide"><form method="dialog"><button>Voltar ao jogo</button></form><h2>Guia de símbolos</h2><div id="list"></div></dialog><script src="jogo.js"></script></html>
